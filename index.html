@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIETRA — Мрамор. Совершенная форма.</title>
+<meta name="description" content="PIETRA — мраморная мастерская полного цикла: столешницы, лестницы, фасады и индивидуальные изделия из натурального камня.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="2" width="25.5" height="25.5" transform="rotate(45 20 2)" stroke="currentColor" stroke-width="1.4"/>
+          <text x="20" y="25" text-anchor="middle" font-family="Bodoni Moda, serif" font-size="16" fill="currentColor">P</text>
+        </svg>
+      </span>
+      <span class="logo__text">PIETRA<br><small>MARBLE&nbsp;ATELIER</small></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#projects">Проекты</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#about">О нас</a>
+    </nav>
+
+    <div class="header__right">
+      <a href="#contact" class="btn btn--ghost">Связаться <span class="arrow">↗</span></a>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#projects">Проекты</a>
+  <a href="#services">Услуги</a>
+  <a href="#process">Процесс</a>
+  <a href="#about">О нас</a>
+  <a href="#contact" class="btn btn--solid">Связаться</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-clip">
+      <img src="images/hero-marble.jpg" alt="Крупный план тёмного мрамора с золотыми прожилками" class="hero__img" data-parallax>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="container hero__content">
+      <p class="kicker reveal">— НАТУРАЛЬНЫЙ КАМЕНЬ · РУЧНАЯ ОБРАБОТКА</p>
+      <h1 class="hero__title">
+        <span class="reveal-line"><span class="reveal-inner">Мрамору</span></span>
+        <span class="reveal-line"><span class="reveal-inner accent">придаём</span></span>
+        <span class="reveal-line"><span class="reveal-inner">смысл.</span></span>
+      </h1>
+      <p class="hero__subtext reveal">Каждая плита — неповторимый узор природы, доведённый&nbsp;до идеальной формы руками наших мастеров.</p>
+    </div>
+
+    <button class="scroll-cue" id="scrollCue" aria-label="Смотреть проекты">
+      <span class="scroll-cue__circle">↓</span>
+      <span class="scroll-cue__label">Смотреть проекты</span>
+    </button>
+
+    <span class="hero__index">01 — 06</span>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats__inner">
+      <div class="stats__text reveal">
+        <p class="kicker">НАШ ПОДХОД</p>
+        <p class="stats__lead">Простой камень превращаем в главный акцент интерьера — от первого эскиза до финального монтажа.</p>
+      </div>
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num" data-count="10" data-suffix="+">0</span>
+          <span class="stat__label">ЛЕТ НА РЫНКЕ</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="500" data-suffix="+">0</span>
+          <span class="stat__label">РЕАЛИЗОВАННЫХ ОБЪЕКТОВ</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="99" data-suffix="%">0</span>
+          <span class="stat__label">ДОВОЛЬНЫХ КЛИЕНТОВ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker reveal">ИЗБРАННЫЕ ОБЪЕКТЫ</p>
+        <h2 class="section-title reveal">Результат, который<br>говорит сам за себя.</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="images/project-kitchen.jpg" alt="Кухонная столешница из мрамора Calacatta Gold" loading="lazy">
+          </div>
+          <div class="project__info">
+            <span class="project__num">01</span>
+            <div>
+              <p class="project__tag">КУХНЯ · ТАШКЕНТ</p>
+              <h3 class="project__title">Столешница Calacatta Gold</h3>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="images/project-staircase.jpg" alt="Монолитная мраморная лестница в частном доме" loading="lazy">
+          </div>
+          <div class="project__info">
+            <span class="project__num">02</span>
+            <div>
+              <p class="project__tag">ЛЕСТНИЦА · ЧАСТНАЯ ВИЛЛА</p>
+              <h3 class="project__title">Монолитная мраморная лестница</h3>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="images/project-facade.jpg" alt="Облицовка фасада бизнес-центра натуральным травертином" loading="lazy">
+          </div>
+          <div class="project__info">
+            <span class="project__num">03</span>
+            <div>
+              <p class="project__tag">ФАСАД · БИЗНЕС-ЦЕНТР</p>
+              <h3 class="project__title">Облицовка травертином</h3>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="kicker reveal">НАШИ УСЛУГИ</p>
+          <h2 class="section-title reveal">От идеи — до<br>готового результата.</h2>
+        </div>
+        <p class="section-lead reveal">Подбор материала, замер, дизайн, производство и профессиональный монтаж — всё одной командой.</p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service reveal">
+          <span class="service__num">01</span>
+          <h3>Кухонные столешницы</h3>
+          <p>Премиальные рабочие поверхности из мрамора, гранита и кварца с точностью до миллиметра.</p>
+        </div>
+        <div class="service reveal">
+          <span class="service__num">02</span>
+          <h3>Полы и лестницы</h3>
+          <p>Долговечные и безопасные решения из натурального камня под ваш интерьер.</p>
+        </div>
+        <div class="service reveal">
+          <span class="service__num">03</span>
+          <h3>Фасады и облицовка</h3>
+          <p>Вентилируемые фасады и декоративная отделка с характером.</p>
+        </div>
+        <div class="service reveal">
+          <span class="service__num">04</span>
+          <h3>Индивидуальные изделия</h3>
+          <p>Камины, раковины, подоконники и уникальные дизайнерские детали на заказ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <p class="kicker reveal">КАК МЫ РАБОТАЕМ</p>
+      <h2 class="section-title reveal">4 шага к идеальному результату.</h2>
+
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <span class="process-step__num">01</span>
+          <h3>Консультация</h3>
+          <p>Обсуждаем идею, бюджет и сроки проекта.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-step__num">02</span>
+          <h3>Замер</h3>
+          <p>Специалист выезжает и снимает точные размеры.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-step__num">03</span>
+          <h3>Обработка</h3>
+          <p>Режем, полируем и проверяем каждую плиту.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-step__num">04</span>
+          <h3>Монтаж</h3>
+          <p>Аккуратно устанавливаем и даём гарантию на работу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__media reveal">
+        <img src="images/texture-marble.jpg" alt="Текстура полированного белого мрамора" data-parallax-slow loading="lazy">
+        <div class="about__badge">
+          <span>100%</span>
+          <small>НАТУРАЛЬНЫЙ МАТЕРИАЛ</small>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="kicker reveal">О НАС</p>
+        <h2 class="section-title reveal">Мастерство<br>и точность.</h2>
+        <p class="reveal">PIETRA — команда, для которой работа с натуральным камнем стала настоящим ремеслом. Мы изучаем рисунок каждой плиты, обрабатываем её на современном оборудовании и вручную доводим каждую деталь до совершенства.</p>
+        <ul class="checklist reveal">
+          <li>Личный менеджер проекта</li>
+          <li>Контроль качества на каждом этапе</li>
+          <li>Гарантия на монтаж</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <p class="kicker reveal">НОВЫЙ ПРОЕКТ</p>
+      <h2 class="cta__title reveal">Создадим интерьер<br>вашей <span class="accent">мечты</span>.</h2>
+      <p class="cta__lead reveal">Расскажите о своём проекте — дадим бесплатную консультацию в течение 15&nbsp;минут.</p>
+      <a href="#" class="btn btn--solid btn--lg reveal">Начать проект <span class="arrow">↗</span></a>
+      <p class="cta__phone reveal">+998 90 000 00 00</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo logo--footer">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="2" width="25.5" height="25.5" transform="rotate(45 20 2)" stroke="currentColor" stroke-width="1.4"/>
+          <text x="20" y="25" text-anchor="middle" font-family="Bodoni Moda, serif" font-size="16" fill="currentColor">P</text>
+        </svg>
+      </span>
+      <span class="logo__text">PIETRA<br><small>MARBLE&nbsp;ATELIER</small></span>
+    </a>
+    <p class="footer__location">ТАШКЕНТ · УЗБЕКИСТАН</p>
+    <div class="footer__social">
+      <a href="#">INSTAGRAM</a>
+      <a href="#">TELEGRAM</a>
+    </div>
+    <p class="footer__copy">© 2026 PIETRA</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
